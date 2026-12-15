@@ -48,6 +48,8 @@ CSS = """<style>
   text-shadow:0 2px 18px rgba(0,0,0,.4);text-wrap:balance}
 .uh-sub{margin-top:18px;font-size:18px;line-height:1.75;color:rgba(255,255,255,.94);
   max-width:60ch;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.uh-pin{display:inline-block;margin-top:18px;background:#C0A434;color:#1B2A18;font-weight:900;
+  font-size:clamp(17px,2.2vw,22px);line-height:1.5;padding:9px 18px;border-radius:4px}
 .uh-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
 .uh-btn{display:inline-block;text-decoration:none;font-size:17px;font-weight:700;
   padding:15px 30px;border-radius:3px;letter-spacing:.04em;transition:.2s;border:1px solid transparent}
@@ -119,7 +121,7 @@ def hero_html(h, phone=True):
     <div class="uh-logo"><img src="%s" alt="瑞禾開發"></div>
     <div class="uh-body">
       <div class="uh-tag">%s</div>
-      <h1 class="uh-h1">%s</h1>
+      <h1 class="uh-h1">%s</h1>%s
       <div class="uh-sub">%s</div>
       <div class="uh-cta">
         %s
@@ -129,7 +131,8 @@ def hero_html(h, phone=True):
   </div>
 </section>
 <div class="ukpi"><div class="ukpi-in">%s</div></div>
-""" % (cls, style, LOGO, h["eyebrow"], title, h["sub"], b1, b2, kpis)
+""" % (cls, style, LOGO, h["eyebrow"], title,
+       '\n      <div class="uh-pin">%s</div>' % h["pin"] if h.get("pin") else "", h["sub"], b1, b2, kpis)
 
 
 IM_CSS = """<style>
