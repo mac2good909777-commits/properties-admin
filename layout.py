@@ -48,8 +48,8 @@ CSS = """<style>
   text-shadow:0 2px 18px rgba(0,0,0,.4);text-wrap:balance}
 .uh-sub{margin-top:18px;font-size:18px;line-height:1.75;color:rgba(255,255,255,.94);
   max-width:60ch;text-shadow:0 1px 10px rgba(0,0,0,.35)}
-.uh-pin{display:inline-block;margin-top:18px;background:#C0A434;color:#1B2A18;font-weight:900;
-  font-size:clamp(17px,2.2vw,22px);line-height:1.5;padding:9px 18px;border-radius:4px}
+.uh-pin{margin-top:18px;padding-left:14px;border-left:3px solid #D8BC55;color:#F0DC93;font-weight:700;
+  font-size:clamp(18px,2.3vw,24px);line-height:1.5;letter-spacing:.04em;text-shadow:0 1px 10px rgba(0,0,0,.5)}
 .uh-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
 .uh-btn{display:inline-block;text-decoration:none;font-size:17px;font-weight:700;
   padding:15px 30px;border-radius:3px;letter-spacing:.04em;transition:.2s;border:1px solid transparent}
