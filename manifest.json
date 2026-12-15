@@ -15,6 +15,14 @@
     ],
     "src_sha256": "307268310d96c867973f036023c33828b3ba5d3da6f07d573485e2daab3e221d"
   },
+  "ChangBin3000": {
+    "outputs": [
+      "ChangBin3000",
+      "ChangBin3000b",
+      "ChangBin3000c"
+    ],
+    "src_sha256": "3e83c83fbc251531bd932c8f57eb5b873c95901a2824e914c5e21ca60220114e"
+  },
   "ChangBinPlating": {
     "outputs": [
       "ChangBinPlating",
